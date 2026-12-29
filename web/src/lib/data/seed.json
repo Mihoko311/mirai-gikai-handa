@@ -20,7 +20,7 @@
    "status": "held",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/454/r806kaikinittei.pdf",
    "sort_order": 2,
-   "summary": "報告5件・議案8件・議員提出2件等の計17件。議員定数を22人から18人とする条例改正（次の一般選挙から施行）が原案可決されました。一般質問は公式通告一覧が画像PDFのため目視転記待ちで、確認できた4人分のみ掲載しています。議員別賛否は議会だより掲載分が未確認です。"
+   "summary": "報告5件・議案8件・議員提出2件等の計17件。議員定数を22人から18人とする条例改正（次の一般選挙から施行）は賛成13・反対7で原案可決、高度先端産業立地促進条例の全部改正は賛成19・反対1で原案可決されました。一般質問は9人・13項目（通告一覧を目視転記済み）。答弁要旨ははんだ市議会だよりNo.243に掲載されていますが、このサイトへの転記は目視転記待ちです。"
   },
   {
    "id": "r8-05",
@@ -31,7 +31,7 @@
    "status": "held",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/454/r80820kaikinittei.pdf",
    "sort_order": 3,
-   "summary": "議案16件・決算認定3件・意見書案1件等の計21件（初日の報告分は公式資料で未確認）。決算3件は認定されました。一般質問の通告一覧と議員別賛否は公式資料で未確認のため目視転記待ちです。"
+   "summary": "報告7件・議案18件・決算認定3件・意見書案1件等の計30件。決算3件は認定され、一般会計等決算の認定は賛成19・反対1でした。国民健康保険事業・後期高齢者医療事業の補正予算は賛成18・反対1で原案可決されました。一般質問は6人・8項目。答弁要旨ははんだ市議会だよりNo.244に掲載されていますが、このサイトへの転記は目視転記待ちです。"
   },
   {
    "id": "r8-06",
@@ -404,7 +404,7 @@
    "number_label": "議案第47号",
    "kind": "市長提出議案",
    "title": "半田市高度先端産業立地促進条例の全部改正について",
-   "result": "原案可決",
+   "result": "原案可決（賛成19・反対1・欠席1。議長は表決に加わらない。反対は有留麻由議員）",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf",
    "source_is_pdf": true,
    "sort_order": 9
@@ -459,7 +459,7 @@
    "number_label": "議員提出第1号",
    "kind": "議員提出議案",
    "title": "半田市議会の議員の定数を定める条例の一部改正について",
-   "result": "原案可決（定数22人を18人に改め、次の一般選挙から施行）",
+   "result": "原案可決（定数22人を18人に改め、次の一般選挙から施行。賛成13・反対7・欠席1。議長は表決に加わらない）",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf",
    "source_is_pdf": true,
    "sort_order": 14
@@ -506,7 +506,7 @@
    "result": "原案可決",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 1
+   "sort_order": 8
   },
   {
    "id": "handa-r8-05-02",
@@ -514,10 +514,10 @@
    "number_label": "議案第53号",
    "kind": "市長提出議案",
    "title": "令和8年度半田市国民健康保険事業特別会計補正予算第1号",
-   "result": "原案可決",
+   "result": "原案可決（賛成18・反対1・欠席2。議長は表決に加わらない。反対は有留麻由議員）",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 2
+   "sort_order": 9
   },
   {
    "id": "handa-r8-05-03",
@@ -528,7 +528,7 @@
    "result": "原案可決",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 3
+   "sort_order": 10
   },
   {
    "id": "handa-r8-05-04",
@@ -536,10 +536,10 @@
    "number_label": "議案第55号",
    "kind": "市長提出議案",
    "title": "令和8年度半田市後期高齢者医療事業特別会計補正予算第1号",
-   "result": "原案可決",
+   "result": "原案可決（賛成18・反対1・欠席2。議長は表決に加わらない。反対は有留麻由議員）",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 4
+   "sort_order": 11
   },
   {
    "id": "handa-r8-05-05",
@@ -550,7 +550,7 @@
    "result": "原案可決",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 5
+   "sort_order": 12
   },
   {
    "id": "handa-r8-05-06",
@@ -561,7 +561,7 @@
    "result": "原案可決",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 6
+   "sort_order": 13
   },
   {
    "id": "handa-r8-05-07",
@@ -572,7 +572,7 @@
    "result": "原案可決",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 7
+   "sort_order": 14
   },
   {
    "id": "handa-r8-05-08",
@@ -583,7 +583,7 @@
    "result": "原案可決",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 8
+   "sort_order": 15
   },
   {
    "id": "handa-r8-05-09",
@@ -594,7 +594,7 @@
    "result": "原案可決",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 9
+   "sort_order": 16
   },
   {
    "id": "handa-r8-05-10",
@@ -605,7 +605,7 @@
    "result": "原案可決",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 10
+   "sort_order": 17
   },
   {
    "id": "handa-r8-05-11",
@@ -616,7 +616,7 @@
    "result": "原案可決",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 11
+   "sort_order": 18
   },
   {
    "id": "handa-r8-05-12",
@@ -627,7 +627,7 @@
    "result": "原案可決",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 12
+   "sort_order": 19
   },
   {
    "id": "handa-r8-05-13",
@@ -638,7 +638,7 @@
    "result": "原案可決",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 13
+   "sort_order": 20
   },
   {
    "id": "handa-r8-05-14",
@@ -649,7 +649,7 @@
    "result": "原案可決",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 14
+   "sort_order": 21
   },
   {
    "id": "handa-r8-05-15",
@@ -660,7 +660,7 @@
    "result": "原案可決",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 15
+   "sort_order": 22
   },
   {
    "id": "handa-r8-05-16",
@@ -671,7 +671,7 @@
    "result": "原案可決",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 16
+   "sort_order": 23
   },
   {
    "id": "handa-r8-05-17",
@@ -679,10 +679,10 @@
    "number_label": "認定第1号",
    "kind": "認定",
    "title": "令和7年度半田市一般会計等歳入歳出決算の認定について",
-   "result": "認定",
+   "result": "認定（賛成19・反対1・欠席1。議長は表決に加わらない。反対は有留麻由議員）",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/889/r81006giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 17
+   "sort_order": 26
   },
   {
    "id": "handa-r8-05-18",
@@ -693,7 +693,7 @@
    "result": "認定",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/889/r81006giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 18
+   "sort_order": 27
   },
   {
    "id": "handa-r8-05-19",
@@ -704,7 +704,7 @@
    "result": "認定",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/889/r81006giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 19
+   "sort_order": 28
   },
   {
    "id": "handa-r8-05-20",
@@ -715,7 +715,7 @@
    "result": "原案可決",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/889/r81006giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 20
+   "sort_order": 29
   },
   {
    "id": "handa-r8-05-21",
@@ -726,7 +726,7 @@
    "result": "原案可決",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/889/r81006giketukekka.pdf",
    "source_is_pdf": true,
-   "sort_order": 21
+   "sort_order": 30
   },
   {
    "id": "handa-r8-06-01",
@@ -1079,6 +1079,105 @@
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf",
    "source_is_pdf": true,
    "sort_order": 32
+  },
+  {
+   "id": "handa-r8-05-x01",
+   "session_id": "r8-05",
+   "number_label": "報告第15号",
+   "kind": "報告",
+   "title": "専決処分の報告について（公用車両が関係する事故の和解及び損害賠償の額の決定）",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf",
+   "source_is_pdf": true,
+   "sort_order": 1
+  },
+  {
+   "id": "handa-r8-05-x02",
+   "session_id": "r8-05",
+   "number_label": "報告第16号",
+   "kind": "報告",
+   "title": "専決処分の報告について（道路管理に起因する事故の和解及び損害賠償の額の決定）",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf",
+   "source_is_pdf": true,
+   "sort_order": 2
+  },
+  {
+   "id": "handa-r8-05-x03",
+   "session_id": "r8-05",
+   "number_label": "報告第17号",
+   "kind": "報告",
+   "title": "令和7年度半田市決算に係る健全化判断比率について",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf",
+   "source_is_pdf": true,
+   "sort_order": 3
+  },
+  {
+   "id": "handa-r8-05-x04",
+   "session_id": "r8-05",
+   "number_label": "報告第18号",
+   "kind": "報告",
+   "title": "令和7年度半田市公営企業決算に係る資金不足比率について",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf",
+   "source_is_pdf": true,
+   "sort_order": 4
+  },
+  {
+   "id": "handa-r8-05-x05",
+   "session_id": "r8-05",
+   "number_label": "報告第19号",
+   "kind": "報告",
+   "title": "令和7年度半田市乙川中部土地区画整理事業特別会計継続費の精算報告について",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf",
+   "source_is_pdf": true,
+   "sort_order": 5
+  },
+  {
+   "id": "handa-r8-05-x06",
+   "session_id": "r8-05",
+   "number_label": "報告第20号",
+   "kind": "報告",
+   "title": "知多南部卸売市場株式会社の経営状況について",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf",
+   "source_is_pdf": true,
+   "sort_order": 6
+  },
+  {
+   "id": "handa-r8-05-x07",
+   "session_id": "r8-05",
+   "number_label": "報告第21号",
+   "kind": "報告",
+   "title": "地方独立行政法人知多半島総合医療機構の経営状況について",
+   "result": "報告のみ（議決なし）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf",
+   "source_is_pdf": true,
+   "sort_order": 7
+  },
+  {
+   "id": "handa-r8-05-x08",
+   "session_id": "r8-05",
+   "number_label": "議案第68号",
+   "kind": "同意",
+   "title": "半田市教育委員会の委員の任命について",
+   "result": "全会一致で可決（はんだ市議会だよりNo.244）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf",
+   "source_is_pdf": true,
+   "sort_order": 24
+  },
+  {
+   "id": "handa-r8-05-x09",
+   "session_id": "r8-05",
+   "number_label": "議案第69号",
+   "kind": "同意",
+   "title": "半田市監査委員の選任について",
+   "result": "全会一致で可決（はんだ市議会だよりNo.244）",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf",
+   "source_is_pdf": true,
+   "sort_order": 25
   }
  ],
  "bill_contents": [
@@ -1295,15 +1394,15 @@
   {
    "bill_id": "handa-r8-04-09",
    "level": "normal",
-   "summary": "「半田市高度先端産業立地促進条例の全部改正について」（議案第47号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
-   "body": "「半田市高度先端産業立地促進条例の全部改正について」（議案第47号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "summary": "「半田市高度先端産業立地促進条例の全部改正について」（議案第47号）は、原案可決（賛成19・反対1・欠席1。議長は表決に加わらない。反対は有留麻由議員）となりました。公式資料（半田市議会公式サイトの議決結果・はんだ市議会だよりNo.243）に基づきます。",
+   "body": "「半田市高度先端産業立地促進条例の全部改正について」（議案第47号）は、原案可決（賛成19・反対1・欠席1。議長は表決に加わらない。反対は有留麻由議員）となりました。公式資料（半田市議会公式サイトの議決結果・はんだ市議会だよりNo.243）に基づきます。",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf"
   },
   {
    "bill_id": "handa-r8-04-10",
    "level": "normal",
-   "summary": "「半田市消防団員等公務災害補償条例の一部改正について」（議案第48号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
-   "body": "「半田市消防団員等公務災害補償条例の一部改正について」（議案第48号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "summary": "「半田市消防団員等公務災害補償条例の一部改正について」（議案第48号）は、原案可決となりました。公式資料（半田市議会公式サイトの議決結果・はんだ市議会だよりNo.243）に基づきます。",
+   "body": "「半田市消防団員等公務災害補償条例の一部改正について」（議案第48号）は、原案可決となりました。公式資料（半田市議会公式サイトの議決結果・はんだ市議会だよりNo.243）に基づきます。",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf"
   },
   {
@@ -1330,8 +1429,8 @@
   {
    "bill_id": "handa-r8-04-14",
    "level": "normal",
-   "summary": "「半田市議会の議員の定数を定める条例の一部改正について」（議員提出第1号）は、原案可決（定数22人を18人に改め、次の一般選挙から施行）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
-   "body": "「半田市議会の議員の定数を定める条例の一部改正について」（議員提出第1号）は、原案可決（定数22人を18人に改め、次の一般選挙から施行）となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "summary": "「半田市議会の議員の定数を定める条例の一部改正について」（議員提出第1号）は、原案可決（定数22人を18人に改め、次の一般選挙から施行。賛成13・反対7・欠席1。議長は表決に加わらない）となりました。公式資料（半田市議会公式サイトの議決結果・はんだ市議会だより）に基づきます。",
+   "body": "「半田市議会の議員の定数を定める条例の一部改正について」（議員提出第1号）は、原案可決（定数22人を18人に改め、次の一般選挙から施行。賛成13・反対7・欠席1。議長は表決に加わらない）となりました。公式資料（半田市議会公式サイトの議決結果・はんだ市議会だより）に基づきます。",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/481/r80626giketukekka.pdf"
   },
   {
@@ -1365,8 +1464,8 @@
   {
    "bill_id": "handa-r8-05-02",
    "level": "normal",
-   "summary": "「令和8年度半田市国民健康保険事業特別会計補正予算第1号」（議案第53号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
-   "body": "「令和8年度半田市国民健康保険事業特別会計補正予算第1号」（議案第53号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "summary": "「令和8年度半田市国民健康保険事業特別会計補正予算第1号」（議案第53号）は、原案可決（賛成18・反対1・欠席2。議長は表決に加わらない。反対は有留麻由議員）となりました。公式資料（半田市議会公式サイトの議決結果・はんだ市議会だより）に基づきます。",
+   "body": "「令和8年度半田市国民健康保険事業特別会計補正予算第1号」（議案第53号）は、原案可決（賛成18・反対1・欠席2。議長は表決に加わらない。反対は有留麻由議員）となりました。公式資料（半田市議会公式サイトの議決結果・はんだ市議会だより）に基づきます。",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf"
   },
   {
@@ -1379,8 +1478,8 @@
   {
    "bill_id": "handa-r8-05-04",
    "level": "normal",
-   "summary": "「令和8年度半田市後期高齢者医療事業特別会計補正予算第1号」（議案第55号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
-   "body": "「令和8年度半田市後期高齢者医療事業特別会計補正予算第1号」（議案第55号）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "summary": "「令和8年度半田市後期高齢者医療事業特別会計補正予算第1号」（議案第55号）は、原案可決（賛成18・反対1・欠席2。議長は表決に加わらない。反対は有留麻由議員）となりました。公式資料（半田市議会公式サイトの議決結果・はんだ市議会だより）に基づきます。",
+   "body": "「令和8年度半田市後期高齢者医療事業特別会計補正予算第1号」（議案第55号）は、原案可決（賛成18・反対1・欠席2。議長は表決に加わらない。反対は有留麻由議員）となりました。公式資料（半田市議会公式サイトの議決結果・はんだ市議会だより）に基づきます。",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/614/r80907giketukekka.pdf"
   },
   {
@@ -1470,8 +1569,8 @@
   {
    "bill_id": "handa-r8-05-17",
    "level": "normal",
-   "summary": "「令和7年度半田市一般会計等歳入歳出決算の認定について」（認定第1号）は、認定となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
-   "body": "「令和7年度半田市一般会計等歳入歳出決算の認定について」（認定第1号）は、認定となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
+   "summary": "「令和7年度半田市一般会計等歳入歳出決算の認定について」（認定第1号）は、認定（賛成19・反対1・欠席1。議長は表決に加わらない。反対は有留麻由議員）となりました。公式資料（半田市議会公式サイトの議決結果・はんだ市議会だより）に基づきます。",
+   "body": "「令和7年度半田市一般会計等歳入歳出決算の認定について」（認定第1号）は、認定（賛成19・反対1・欠席1。議長は表決に加わらない。反対は有留麻由議員）となりました。公式資料（半田市議会公式サイトの議決結果・はんだ市議会だより）に基づきます。",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/889/r81006giketukekka.pdf"
   },
   {
@@ -1725,6 +1824,209 @@
    "summary": "「議員派遣について」（番号なし）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
    "body": "「議員派遣について」（番号なし）は、原案可決となりました。公式資料（半田市議会公式サイトの議事日程・議決結果）に基づきます。",
    "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/013/203/r81218giketukekka.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-x01",
+   "level": "normal",
+   "summary": "「専決処分の報告について（公用車両が関係する事故の和解及び損害賠償の額の決定）」（報告第15号）は、報告のみ（議決なし）となりました。公式資料（はんだ市議会だよりNo.244、令和8年11月1日号）に基づきます。",
+   "body": "「専決処分の報告について（公用車両が関係する事故の和解及び損害賠償の額の決定）」（報告第15号）は、報告のみ（議決なし）となりました。公式資料（はんだ市議会だよりNo.244、令和8年11月1日号）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-x02",
+   "level": "normal",
+   "summary": "「専決処分の報告について（道路管理に起因する事故の和解及び損害賠償の額の決定）」（報告第16号）は、報告のみ（議決なし）となりました。公式資料（はんだ市議会だよりNo.244、令和8年11月1日号）に基づきます。",
+   "body": "「専決処分の報告について（道路管理に起因する事故の和解及び損害賠償の額の決定）」（報告第16号）は、報告のみ（議決なし）となりました。公式資料（はんだ市議会だよりNo.244、令和8年11月1日号）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-x03",
+   "level": "normal",
+   "summary": "「令和7年度半田市決算に係る健全化判断比率について」（報告第17号）は、報告のみ（議決なし）となりました。公式資料（はんだ市議会だよりNo.244、令和8年11月1日号）に基づきます。",
+   "body": "「令和7年度半田市決算に係る健全化判断比率について」（報告第17号）は、報告のみ（議決なし）となりました。公式資料（はんだ市議会だよりNo.244、令和8年11月1日号）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-x04",
+   "level": "normal",
+   "summary": "「令和7年度半田市公営企業決算に係る資金不足比率について」（報告第18号）は、報告のみ（議決なし）となりました。公式資料（はんだ市議会だよりNo.244、令和8年11月1日号）に基づきます。",
+   "body": "「令和7年度半田市公営企業決算に係る資金不足比率について」（報告第18号）は、報告のみ（議決なし）となりました。公式資料（はんだ市議会だよりNo.244、令和8年11月1日号）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-x05",
+   "level": "normal",
+   "summary": "「令和7年度半田市乙川中部土地区画整理事業特別会計継続費の精算報告について」（報告第19号）は、報告のみ（議決なし）となりました。公式資料（はんだ市議会だよりNo.244、令和8年11月1日号）に基づきます。",
+   "body": "「令和7年度半田市乙川中部土地区画整理事業特別会計継続費の精算報告について」（報告第19号）は、報告のみ（議決なし）となりました。公式資料（はんだ市議会だよりNo.244、令和8年11月1日号）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-x06",
+   "level": "normal",
+   "summary": "「知多南部卸売市場株式会社の経営状況について」（報告第20号）は、報告のみ（議決なし）となりました。公式資料（はんだ市議会だよりNo.244、令和8年11月1日号）に基づきます。",
+   "body": "「知多南部卸売市場株式会社の経営状況について」（報告第20号）は、報告のみ（議決なし）となりました。公式資料（はんだ市議会だよりNo.244、令和8年11月1日号）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-x07",
+   "level": "normal",
+   "summary": "「地方独立行政法人知多半島総合医療機構の経営状況について」（報告第21号）は、報告のみ（議決なし）となりました。公式資料（はんだ市議会だよりNo.244、令和8年11月1日号）に基づきます。",
+   "body": "「地方独立行政法人知多半島総合医療機構の経営状況について」（報告第21号）は、報告のみ（議決なし）となりました。公式資料（はんだ市議会だよりNo.244、令和8年11月1日号）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-x08",
+   "level": "normal",
+   "summary": "「半田市教育委員会の委員の任命について」（議案第68号）は、全会一致で可決（はんだ市議会だよりNo.244）となりました。公式資料（はんだ市議会だよりNo.244、令和8年11月1日号）に基づきます。",
+   "body": "「半田市教育委員会の委員の任命について」（議案第68号）は、全会一致で可決（はんだ市議会だよりNo.244）となりました。公式資料（はんだ市議会だよりNo.244、令和8年11月1日号）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-x09",
+   "level": "normal",
+   "summary": "「半田市監査委員の選任について」（議案第69号）は、全会一致で可決（はんだ市議会だよりNo.244）となりました。公式資料（はんだ市議会だよりNo.244、令和8年11月1日号）に基づきます。",
+   "body": "「半田市監査委員の選任について」（議案第69号）は、全会一致で可決（はんだ市議会だよりNo.244）となりました。公式資料（はんだ市議会だよりNo.244、令和8年11月1日号）に基づきます。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-01",
+   "level": "detailed",
+   "summary": "報告第10号「半田市土地開発公社の経営状況について」は報告のみ（議決なし）。はんだ市議会だよりNo.243（令和8年9月1日号）と公式議決結果に基づく詳しい版です。",
+   "body": "令和8年第4回定例会（2026年6月16日〜6月26日）に提出された報告です。審議の場は本会議とはんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に示されています。結果は「報告のみ（議決なし）」です。はんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に掲載されています。質疑・答弁の詳細は公式会議録で確認できる範囲を超えて推測では書きません。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/581/24306.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-02",
+   "level": "detailed",
+   "summary": "報告第11号「令和7年度半田市一般会計繰越明許費の繰越しについて」は報告のみ（議決なし）。はんだ市議会だよりNo.243（令和8年9月1日号）と公式議決結果に基づく詳しい版です。",
+   "body": "令和8年第4回定例会（2026年6月16日〜6月26日）に提出された報告です。審議の場は本会議とはんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に示されています。結果は「報告のみ（議決なし）」です。はんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に掲載されています。質疑・答弁の詳細は公式会議録で確認できる範囲を超えて推測では書きません。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/581/24306.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-03",
+   "level": "detailed",
+   "summary": "報告第12号「令和7年度半田市ＪＲ半田駅前土地区画整理事業特別会計繰越明許費の繰越しについて」は報告のみ（議決なし）。はんだ市議会だよりNo.243（令和8年9月1日号）と公式議決結果に基づく詳しい版です。",
+   "body": "令和8年第4回定例会（2026年6月16日〜6月26日）に提出された報告です。審議の場は本会議とはんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に示されています。結果は「報告のみ（議決なし）」です。はんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に掲載されています。質疑・答弁の詳細は公式会議録で確認できる範囲を超えて推測では書きません。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/581/24306.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-04",
+   "level": "detailed",
+   "summary": "報告第13号「令和7年度半田市水道事業会計予算の繰越しについて」は報告のみ（議決なし）。はんだ市議会だよりNo.243（令和8年9月1日号）と公式議決結果に基づく詳しい版です。",
+   "body": "令和8年第4回定例会（2026年6月16日〜6月26日）に提出された報告です。審議の場は本会議とはんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に示されています。結果は「報告のみ（議決なし）」です。はんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に掲載されています。質疑・答弁の詳細は公式会議録で確認できる範囲を超えて推測では書きません。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/581/24306.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-05",
+   "level": "detailed",
+   "summary": "報告第14号「令和7年度半田市下水道事業会計予算の繰越しについて」は報告のみ（議決なし）。はんだ市議会だよりNo.243（令和8年9月1日号）と公式議決結果に基づく詳しい版です。",
+   "body": "令和8年第4回定例会（2026年6月16日〜6月26日）に提出された報告です。審議の場は本会議とはんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に示されています。結果は「報告のみ（議決なし）」です。はんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に掲載されています。質疑・答弁の詳細は公式会議録で確認できる範囲を超えて推測では書きません。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/581/24306.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-06",
+   "level": "detailed",
+   "summary": "議案第44号「令和8年度半田市一般会計補正予算第2号」は原案可決。はんだ市議会だよりNo.243（令和8年9月1日号）と公式議決結果に基づく詳しい版です。",
+   "body": "令和8年第4回定例会（2026年6月16日〜6月26日）に提出された市長提出議案です。審議の場は予算委員会とはんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に示されています。結果は「原案可決」です。はんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に掲載されています。質疑・答弁の詳細は公式会議録で確認できる範囲を超えて推測では書きません。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/581/24306.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-07",
+   "level": "detailed",
+   "summary": "議案第45号「令和8年度半田市水道事業会計補正予算第1号」は原案可決。はんだ市議会だよりNo.243（令和8年9月1日号）と公式議決結果に基づく詳しい版です。",
+   "body": "令和8年第4回定例会（2026年6月16日〜6月26日）に提出された市長提出議案です。審議の場は予算委員会とはんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に示されています。結果は「原案可決」です。はんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に掲載されています。質疑・答弁の詳細は公式会議録で確認できる範囲を超えて推測では書きません。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/581/24306.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-08",
+   "level": "detailed",
+   "summary": "議案第46号「半田市立公民館条例の一部改正について」は原案可決。はんだ市議会だよりNo.243（令和8年9月1日号）と公式議決結果に基づく詳しい版です。",
+   "body": "令和8年第4回定例会（2026年6月16日〜6月26日）に提出された市長提出議案です。審議の場は文教厚生委員会とはんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に示されています。結果は「原案可決」です。成岩地域共創センターの供用開始に伴い、半田市立成岩公民館を廃止するため、条例の一部を改正するものです（はんだ市議会だよりNo.243「議案Pick Up」）。全会一致で可決した案件として同号に掲載されています。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/581/24306.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-09",
+   "level": "detailed",
+   "summary": "議案第47号「半田市高度先端産業立地促進条例の全部改正について」は原案可決（賛成19・反対1・欠席1。議長は表決に加わらない。反対は有留麻由議員）。はんだ市議会だよりNo.243（令和8年9月1日号）と公式議決結果に基づく詳しい版です。",
+   "body": "令和8年第4回定例会（2026年6月16日〜6月26日）に提出された市長提出議案です。結果は「原案可決（賛成19・反対1・欠席1。議長は表決に加わらない。反対は有留麻由議員）」です。市内への企業誘致強化及び市内企業の市外流出防止のため「工場等立地促進奨励金」と「市民雇用・定住促進奨励金」を創設するにあたり、運用中の奨励金・補助金制度との一元化を図るため、現行条例を全部改正し「半田市産業立地促進条例」とするものです（同No.243「議案Pick Up」）。賛否が分かれた案件として議員別の賛否が同号に掲載されています。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/581/24306.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-10",
+   "level": "detailed",
+   "summary": "議案第48号「半田市消防団員等公務災害補償条例の一部改正について」は原案可決。はんだ市議会だよりNo.243（令和8年9月1日号）と公式議決結果に基づく詳しい版です。",
+   "body": "令和8年第4回定例会（2026年6月16日〜6月26日）に提出された市長提出議案です。審議の場は総務委員会とはんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に示されています。結果は「原案可決」です。はんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に掲載されています。質疑・答弁の詳細は公式会議録で確認できる範囲を超えて推測では書きません。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/581/24306.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-11",
+   "level": "detailed",
+   "summary": "議案第49号「亀崎地区無電柱化等整備工事（週休2日）請負契約の締結について」は原案可決。はんだ市議会だよりNo.243（令和8年9月1日号）と公式議決結果に基づく詳しい版です。",
+   "body": "令和8年第4回定例会（2026年6月16日〜6月26日）に提出された市長提出議案です。審議の場は建設産業委員会とはんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に示されています。結果は「原案可決」です。はんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に掲載されています。質疑・答弁の詳細は公式会議録で確認できる範囲を超えて推測では書きません。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/581/24306.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-12",
+   "level": "detailed",
+   "summary": "議案第50号「半田市農業委員会の委員の任命について」は同意。はんだ市議会だよりNo.243（令和8年9月1日号）と公式議決結果に基づく詳しい版です。",
+   "body": "令和8年第4回定例会（2026年6月16日〜6月26日）に提出された同意です。審議の場は本会議とはんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に示されています。結果は「同意」です。はんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に掲載されています。質疑・答弁の詳細は公式会議録で確認できる範囲を超えて推測では書きません。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/581/24306.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-13",
+   "level": "detailed",
+   "summary": "議案第51号「令和8年度半田市一般会計補正予算第3号」は原案可決。はんだ市議会だよりNo.243（令和8年9月1日号）と公式議決結果に基づく詳しい版です。",
+   "body": "令和8年第4回定例会（2026年6月16日〜6月26日）に提出された市長提出議案です。審議の場は予算委員会とはんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に示されています。結果は「原案可決」です。はんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に掲載されています。質疑・答弁の詳細は公式会議録で確認できる範囲を超えて推測では書きません。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/581/24306.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-14",
+   "level": "detailed",
+   "summary": "議員提出第1号「半田市議会の議員の定数を定める条例の一部改正について」は原案可決（定数22人を18人に改め、次の一般選挙から施行。賛成13・反対7・欠席1。議長は表決に加わらない）。はんだ市議会だよりNo.243（令和8年9月1日号）と公式議決結果に基づく詳しい版です。",
+   "body": "令和8年第4回定例会（2026年6月16日〜6月26日）に提出された議員提出議案です。結果は「原案可決（定数22人を18人に改め、次の一般選挙から施行。賛成13・反対7・欠席1。議長は表決に加わらない）」です。現行の議員定数22人を18人に削減するものです（同No.243「議案Pick Up」）。賛否が分かれた案件として議員別の賛否が掲載され、反対討論（有留麻由議員、坂井美穂議員）と賛成討論が同号に掲載されています。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/581/24306.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-15",
+   "level": "detailed",
+   "summary": "議員提出第2号「特別委員会の設置について」は原案可決。はんだ市議会だよりNo.243（令和8年9月1日号）と公式議決結果に基づく詳しい版です。",
+   "body": "令和8年第4回定例会（2026年6月16日〜6月26日）に提出された議員提出議案です。審議の場は本会議とはんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に示されています。結果は「原案可決」です。はんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に掲載されています。質疑・答弁の詳細は公式会議録で確認できる範囲を超えて推測では書きません。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/581/24306.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-16",
+   "level": "detailed",
+   "summary": "番号なし「特別委員会委員の選任について」は選任。はんだ市議会だよりNo.243（令和8年9月1日号）と公式議決結果に基づく詳しい版です。",
+   "body": "令和8年第4回定例会（2026年6月16日〜6月26日）に提出された人事です。結果は「選任」です。はんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に掲載されています。質疑・答弁の詳細は公式会議録で確認できる範囲を超えて推測では書きません。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/581/24306.pdf"
+  },
+  {
+   "bill_id": "handa-r8-04-17",
+   "level": "detailed",
+   "summary": "番号なし「議員派遣について」は原案可決。はんだ市議会だよりNo.243（令和8年9月1日号）と公式議決結果に基づく詳しい版です。",
+   "body": "令和8年第4回定例会（2026年6月16日〜6月26日）に提出されたその他です。結果は「原案可決」です。はんだ市議会だよりNo.243（令和8年9月1日号）の審議結果欄に掲載されています。質疑・答弁の詳細は公式会議録で確認できる範囲を超えて推測では書きません。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/581/24306.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-02",
+   "level": "detailed",
+   "summary": "議案第53号「令和8年度半田市国民健康保険事業特別会計補正予算第1号」は原案可決（賛成18・反対1・欠席2。議長は表決に加わらない。反対は有留麻由議員）。はんだ市議会だよりNo.244（令和8年11月1日号）と公式議決結果に基づく詳しい版です。",
+   "body": "令和8年第5回定例会（2026年8月27日〜10月6日）に提出された市長提出議案です。審議の場は予算委員会とはんだ市議会だよりNo.244（令和8年11月1日号）の審議結果欄に示されています。結果は「原案可決（賛成18・反対1・欠席2。議長は表決に加わらない。反対は有留麻由議員）」です。はんだ市議会だよりNo.244（令和8年11月1日号）の審議結果欄に掲載されています。質疑・答弁の詳細は公式会議録で確認できる範囲を超えて推測では書きません。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-04",
+   "level": "detailed",
+   "summary": "議案第55号「令和8年度半田市後期高齢者医療事業特別会計補正予算第1号」は原案可決（賛成18・反対1・欠席2。議長は表決に加わらない。反対は有留麻由議員）。はんだ市議会だよりNo.244（令和8年11月1日号）と公式議決結果に基づく詳しい版です。",
+   "body": "令和8年第5回定例会（2026年8月27日〜10月6日）に提出された市長提出議案です。審議の場は予算委員会とはんだ市議会だよりNo.244（令和8年11月1日号）の審議結果欄に示されています。結果は「原案可決（賛成18・反対1・欠席2。議長は表決に加わらない。反対は有留麻由議員）」です。はんだ市議会だよりNo.244（令和8年11月1日号）の審議結果欄に掲載されています。質疑・答弁の詳細は公式会議録で確認できる範囲を超えて推測では書きません。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf"
+  },
+  {
+   "bill_id": "handa-r8-05-17",
+   "level": "detailed",
+   "summary": "認定第1号「令和7年度半田市一般会計等歳入歳出決算の認定について」は認定（賛成19・反対1・欠席1。議長は表決に加わらない。反対は有留麻由議員）。はんだ市議会だよりNo.244（令和8年11月1日号）と公式議決結果に基づく詳しい版です。",
+   "body": "令和8年第5回定例会（2026年8月27日〜10月6日）に提出された認定です。審議の場は決算委員会とはんだ市議会だよりNo.244（令和8年11月1日号）の審議結果欄に示されています。結果は「認定（賛成19・反対1・欠席1。議長は表決に加わらない。反対は有留麻由議員）」です。はんだ市議会だよりNo.244（令和8年11月1日号）の審議結果欄に掲載されています。質疑・答弁の詳細は公式会議録で確認できる範囲を超えて推測では書きません。",
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/989/24405.pdf"
   }
  ],
  "general_questions": [
@@ -1733,44 +2035,171 @@
    "member_name": "中村和也",
    "faction": "つなぐ未来",
    "topics": [
-    "通告項目は公式PDFが画像のため目視転記待ち"
+    "意思疎通支援事業における手話通訳派遣の基本的な考え方について",
+    "手話通訳派遣の申請・判断・通知における運用改善について",
+    "手話通訳派遣の対象範囲と制度見直しについて"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.city.handa.lg.jp/shisei/koho/1004056/1004057/1011243/1011912/1012123.html"
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/123/r806ippannshitumonn.pdf"
   },
   {
    "session_id": "r8-04",
    "member_name": "岩田玲子",
    "faction": "創造みらい半田",
    "topics": [
-    "通告項目は公式PDFが画像のため目視転記待ち"
+    "自治区内の負担軽減と持続可能な自治活動について"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.city.handa.lg.jp/shisei/koho/1004056/1004057/1011243/1011912/1012123.html"
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/123/r806ippannshitumonn.pdf"
   },
   {
    "session_id": "r8-04",
    "member_name": "伊藤正興",
    "faction": "チャレンジはんだ",
    "topics": [
-    "通告項目は公式PDFが画像のため目視転記待ち"
+    "市民に愛される公園の維持管理及び整備について問う",
+    "記念植樹補助事業について問う"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.city.handa.lg.jp/shisei/koho/1004056/1004057/1011243/1011912/1012123.html"
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/123/r806ippannshitumonn.pdf"
   },
   {
    "session_id": "r8-04",
    "member_name": "麻生七海",
    "faction": "公明党",
    "topics": [
-    "通告項目は公式PDFが画像のため目視転記待ち"
+    "民間住宅耐震事業の補助対象の見直しについて"
    ],
    "answer_summary": null,
    "notice_only": false,
-   "source_url": "https://www.city.handa.lg.jp/shisei/koho/1004056/1004057/1011243/1011912/1012123.html"
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/123/r806ippannshitumonn.pdf"
+  },
+  {
+   "session_id": "r8-04",
+   "member_name": "田中嵩久",
+   "faction": "創造みらい半田",
+   "topics": [
+    "子どもを産み育てやすい環境づくりに向けた乳幼児睡眠支援について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/123/r806ippannshitumonn.pdf"
+  },
+  {
+   "session_id": "r8-04",
+   "member_name": "有留麻由",
+   "faction": null,
+   "topics": [
+    "おでかけタクシーの充実を求める",
+    "加齢性難聴の早期発見・早期介入、及び補聴器購入費助成制度の創設を求める"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/123/r806ippannshitumonn.pdf"
+  },
+  {
+   "session_id": "r8-04",
+   "member_name": "山田清一",
+   "faction": "公明党",
+   "topics": [
+    "人口減少・財政制約・インフレ時代における公共施設マネジメントと持続可能な都市経営について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/123/r806ippannshitumonn.pdf"
+  },
+  {
+   "session_id": "r8-04",
+   "member_name": "坂井美穂",
+   "faction": "公明党",
+   "topics": [
+    "子どもの権利保障を基盤とした「生きる教育」の推進について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/123/r806ippannshitumonn.pdf"
+  },
+  {
+   "session_id": "r8-04",
+   "member_name": "榊原瑞輝",
+   "faction": "創造みらい半田",
+   "topics": [
+    "豊かな市民生活の実現に向けた公共交通の在り方について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/012/123/r806ippannshitumonn.pdf"
+  },
+  {
+   "session_id": "r8-05",
+   "member_name": "有留麻由",
+   "faction": null,
+   "topics": [
+    "放課後ひろばについて問う",
+    "半田市国民健康保険税について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/484/r808tuukokuichiran.pdf"
+  },
+  {
+   "session_id": "r8-05",
+   "member_name": "岩田玲子",
+   "faction": "創造みらい半田",
+   "topics": [
+    "自分らしく生きるための「人生会議（ACP：アドバンス・ケア・プランニング）」の更なる推進とエンディングノートについて"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/484/r808tuukokuichiran.pdf"
+  },
+  {
+   "session_id": "r8-05",
+   "member_name": "坂井美穂",
+   "faction": "公明党",
+   "topics": [
+    "高齢者肺炎球菌感染症の予防と20価肺炎球菌結合型ワクチン（PCV20）の接種機会の確保について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/484/r808tuukokuichiran.pdf"
+  },
+  {
+   "session_id": "r8-05",
+   "member_name": "伊藤正興",
+   "faction": "チャレンジはんだ",
+   "topics": [
+    "コンテナ型トイレについて問う",
+    "災害時における井戸の活用について問う"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/484/r808tuukokuichiran.pdf"
+  },
+  {
+   "session_id": "r8-05",
+   "member_name": "麻生七海",
+   "faction": "公明党",
+   "topics": [
+    "膵臓がんの早期発見・早期治療に向けた取組について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/484/r808tuukokuichiran.pdf"
+  },
+  {
+   "session_id": "r8-05",
+   "member_name": "中村和也",
+   "faction": "つなぐ未来",
+   "topics": [
+    "交通安全対策の推進について"
+   ],
+   "answer_summary": null,
+   "notice_only": false,
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/484/r808tuukokuichiran.pdf"
   },
   {
    "session_id": "r8-06",
